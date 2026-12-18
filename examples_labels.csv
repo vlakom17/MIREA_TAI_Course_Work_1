@@ -1,0 +1,11 @@
+filename,joint,BE,label
+example_01.bmp,PIP-S,1,1
+example_02.bmp,PIP-M,1,1
+example_03.bmp,PIP-R,2,1
+example_04.bmp,S,3,1
+example_05.bmp,MCP-M,0,0
+example_06.bmp,PIP-M,5,1
+example_07.bmp,L,0,0
+example_08.bmp,U,0,0
+example_09.bmp,MCP-R,0,0
+example_10.bmp,S,0,0
